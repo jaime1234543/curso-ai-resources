@@ -1,0 +1,16 @@
+{
+  "name": "crypto-toolkit",
+  "version": "1.0.0",
+  "description": "Bot unificado de crypto - Precios, alertas, Fear & Greed",
+  "type": "module",
+  "main": "index.mjs",
+  "scripts": {
+    "start": "node index.mjs",
+    "price": "node index.mjs price",
+    "fear": "node index.mjs fear",
+    "top": "node index.mjs top"
+  },
+  "keywords": ["crypto", "bitcoin", "telegram", "bot", "alerts"],
+  "author": "Curso AI",
+  "license": "MIT"
+}
